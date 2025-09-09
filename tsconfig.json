@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "jsx": "react-jsx",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@radix-ui/react-slot@*": ["node_modules/@radix-ui/react-slot"],
+      "@radix-ui/react-avatar@*": ["node_modules/@radix-ui/react-avatar"],
+      "class-variance-authority@*": ["node_modules/class-variance-authority"]
+    }
+  },
+  "include": ["**/*"]
+}

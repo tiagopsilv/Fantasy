@@ -1,0 +1,14 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    alias: [
+      // Ex.: "@radix-ui/react-slot@1.1.2"  ->  "@radix-ui/react-slot"
+      { find: /(@radix-ui\/react-[^@]+)@\d+\.\d+\.\d+$/, replacement: '$1' },
+      // Ex.: "class-variance-authority@0.7.1" -> "class-variance-authority"
+      { find: /(class-variance-authority)@\d+\.\d+\.\d+$/, replacement: '$1' },
+    ],
+  },
+})
