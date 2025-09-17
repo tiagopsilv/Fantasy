@@ -683,9 +683,9 @@ function AppContent() {
   ]
 
   return (
-    <div className="flex h-screen bg-slate-900 text-white">
+    <div className="flex min-h-screen bg-slate-900 text-white">
       {/* Sidebar */}
-      <div className="w-64 bg-slate-800 p-4 flex flex-col">
+      <div className="w-64 bg-slate-800 p-4 flex flex-col min-h-screen sticky top-0">
         <div className="mb-8">
           <h1 className="text-xl font-bold text-green-400">Fantasy 10 Jardas</h1>
           <p className="text-xs text-slate-400 mt-1">NFL o ano inteiro com o JP!</p>
@@ -770,7 +770,7 @@ function AppContent() {
       </div>
 
       {/* Main Content */}
-      <div className="flex-1 overflow-auto">
+      <div className="flex-1 bg-slate-900">
         {/* Hero Section NFL */}
         <div className="relative h-80 overflow-hidden">
           <div className="absolute inset-0">
@@ -850,7 +850,7 @@ function AppContent() {
           </div>
         </div>
         
-        <div className="p-6">
+        <div className="p-6 bg-slate-900">
           {/* Barra de Navegação Rápida */}
           <div className="flex justify-between items-center mb-6">
             <div className="flex gap-3">
@@ -1969,7 +1969,7 @@ function AppContent() {
           <SkinSection />
 
           {/* Cards NFL Ativos */}
-          <Card className="bg-gradient-to-r from-emerald-900/60 to-teal-900/60 border-emerald-400 text-white">
+          <Card className="bg-gradient-to-r from-emerald-900/60 to-teal-900/60 border-emerald-400 text-white mb-6">
             <CardHeader>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
@@ -2035,6 +2035,7 @@ function AppContent() {
               </div>
             </CardContent>
           </Card>
+          
         </div>
       </div>
     </div>
